@@ -1,0 +1,14 @@
+{
+  "name": "stage-fright",
+  "out": "out",
+  "format": "4:5",
+  "pdf": true,
+  "slides": [
+    { "type": "cover", "kicker": "Know-how", "title": "Stage fright doesn't go away. <em>You learn to work with it.</em>", "sub": "5 things our speakers do before they stand up." },
+    { "type": "point", "big": "1", "title": "Breathe out longer than you breathe in", "body": "Four seconds in, six seconds out, three times. Your heart rate drops before you say a word.", "tip": "Try it now, before you swipe." },
+    { "type": "list", "kicker": "Before you speak", "title": "A 60-second checklist", "items": ["Feet flat on the floor", "Your first sentence, memorised", "One friendly face in the room"] },
+    { "type": "quote", "quote": "Listen, I'm a bit nervous. And then the speech went fine.", "who": "Meeting participant" },
+    { "type": "question", "q": "Coffee or tea? Defend your choice in one minute." },
+    { "type": "cta", "kicker": "Guests welcome", "title": "Practise with us. <em>You can just watch.</em>" }
+  ]
+}

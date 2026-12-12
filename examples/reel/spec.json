@@ -1,0 +1,10 @@
+{
+  "name": "table-topics",
+  "out": "out",
+  "music": "light-pulse",
+  "segments": [
+    { "type": "card", "template": "intro", "dur": 2.5, "title": "Table Topics<br><em>in 2 minutes</em>" },
+    { "type": "card", "template": "question", "dur": 9, "q": "Which place in your city would you show a visitor first?" },
+    { "type": "card", "template": "outro", "dur": 3.5 }
+  ]
+}

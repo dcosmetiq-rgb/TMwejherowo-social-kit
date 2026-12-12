@@ -1,0 +1,13 @@
+# people's photos, videos, transcripts and finished posts stay private
+meetings/*
+!meetings/README.md
+posts/*
+!posts/README.md
+club/photos/*
+!club/photos/.gitkeep
+# generated
+render/node_modules/
+render/music/*.wav
+examples/*/out/
+.venv/
+.DS_Store

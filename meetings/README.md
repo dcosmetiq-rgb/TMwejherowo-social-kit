@@ -1,0 +1,1 @@
+One folder per meeting: `meetings/YYYY-MM-DD/` with a zip or the photos and videos. Then run `zsh render/intake.sh meetings/YYYY-MM-DD`. This folder is in .gitignore: people's photos never go to the repository.

@@ -1,0 +1,16 @@
+{
+  "club": "Toastmasters Example City",
+  "website": "example-club.org",
+  "language": "en",
+  "typography": "en",
+  "meetingLine": "<b>Thursday, 7:00 PM</b> · 12 Main Street, Example City<br>Toastmasters is a non-profit. Guests are always free.",
+  "meetingShort": "<b>Thursday, 7:00 PM</b><br>12 Main Street, Example City<br>Non-profit, guests are free",
+  "logo": "brand/toastmasters-logo.png",
+  "music": "warm-note",
+  "colors": {},
+  "labels": {
+    "tagline": "Public speaking club · Toastmasters International",
+    "introKicker": "Thursday, 7:00 PM",
+    "outroTitle": "Come on Thursday.<br><em>You can just watch.</em>"
+  }
+}

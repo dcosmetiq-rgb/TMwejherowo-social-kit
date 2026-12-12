@@ -1,0 +1,60 @@
+/* Club social graphics. Colours from the Toastmasters International brand manual; Montserrat + Source Sans 3 (open licence, loaded from the Fontsource CDN). */
+@font-face{font-family:M;font-weight:800;src:url(https://cdn.jsdelivr.net/fontsource/fonts/montserrat@latest/latin-ext-800-normal.woff2);unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:800;src:url(https://cdn.jsdelivr.net/fontsource/fonts/montserrat@latest/latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:M;font-weight:700;src:url(https://cdn.jsdelivr.net/fontsource/fonts/montserrat@latest/latin-ext-700-normal.woff2);unicode-range:U+0100-02AF}
+@font-face{font-family:M;font-weight:700;src:url(https://cdn.jsdelivr.net/fontsource/fonts/montserrat@latest/latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:S;font-weight:400;src:url(https://cdn.jsdelivr.net/fontsource/fonts/source-sans-3@latest/latin-ext-400-normal.woff2);unicode-range:U+0100-02AF}
+@font-face{font-family:S;font-weight:400;src:url(https://cdn.jsdelivr.net/fontsource/fonts/source-sans-3@latest/latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:S;font-weight:600;src:url(https://cdn.jsdelivr.net/fontsource/fonts/source-sans-3@latest/latin-ext-600-normal.woff2);unicode-range:U+0100-02AF}
+@font-face{font-family:S;font-weight:600;src:url(https://cdn.jsdelivr.net/fontsource/fonts/source-sans-3@latest/latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+:root{
+  --blue:#004165;--blue-d:#00304b;--blue-l:#e3edf3;--maroon:#772432;--maroon-l:#f5e7ea;
+  --gray:#a9b2b1;--yellow:#f2df74;--ok:#1f8a4c;--red:#b3261e;
+  --dark:#06263a;--dark-text:#e8eff3;--dark-muted:#a9bccb;--text:#0f1d27;--muted:#4a5a63;--bg:#f6f7f7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:var(--w);height:var(--h);overflow:hidden}
+body{font-family:S,sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;position:relative}
+.dark{background:radial-gradient(120% 90% at 25% 0%,#0a4a70 0%,#06263a 62%);color:var(--dark-text)}
+.maroon{background:radial-gradient(120% 90% at 25% 0%,#8d2d3e 0%,#5a1a25 70%);color:#fff}
+.light{background:var(--bg)}
+.pad{position:absolute;inset:var(--pad) var(--pad) calc(var(--pad) + 14px) var(--pad);display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:22px;font:800 calc(var(--u)*1.55) M;letter-spacing:-.01em}
+.brand img{width:calc(var(--u)*4.4);height:auto}
+.dark .brand,.maroon .brand{color:#fff}.light .brand{color:var(--blue)}
+.brand small{display:block;font:600 calc(var(--u)*.95) S;letter-spacing:.02em;opacity:.75;margin-top:4px}
+.kicker{font:700 calc(var(--u)*1.05) M;letter-spacing:.16em;text-transform:uppercase;color:var(--maroon)}
+.dark .kicker,.maroon .kicker{color:var(--yellow)}
+h1,h2{font-family:M;font-weight:800;letter-spacing:-.025em;line-height:1.04}
+h1{font-size:calc(var(--u)*5.2)}h2{font-size:calc(var(--u)*3.9)}
+h1 em,h2 em{font-style:normal;color:var(--blue)}
+.dark h1 em,.dark h2 em,.maroon h1 em,.maroon h2 em{color:var(--yellow)}
+p.body{font:400 calc(var(--u)*1.85)/1.38 S;color:var(--muted)}
+.dark p.body,.maroon p.body{color:var(--dark-muted)}.maroon p.body{color:#f1d9dd}
+p.body b{font-weight:600;color:var(--text)}.dark p.body b,.maroon p.body b{color:#fff}
+.grow{flex:1}
+.bar{position:absolute;left:0;right:0;bottom:0;height:14px;background:linear-gradient(90deg,var(--blue) 0 50%,var(--maroon) 50%)}
+.num{font:800 calc(var(--u)*9) M;line-height:.9;color:var(--blue);letter-spacing:-.04em}
+.dark .num{color:var(--yellow)}
+.pager{font:700 calc(var(--u)*1.1) M;letter-spacing:.1em;color:var(--gray)}
+.swipe{display:flex;align-items:center;gap:12px;font:700 calc(var(--u)*1.2) M;color:var(--blue)}
+.dark .swipe{color:var(--yellow)}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.url{font:700 calc(var(--u)*1.45) M;color:var(--blue)}.dark .url,.maroon .url{color:#fff}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:14px 26px;border-radius:999px;font:700 calc(var(--u)*1.35) M}
+.chip-y{background:var(--yellow);color:var(--dark)}.chip-b{background:var(--blue);color:#fff}.chip-o{border:2px solid rgba(232,239,243,.45);color:#fff}
+.card{background:#fff;border-radius:28px;padding:calc(var(--u)*2.2);box-shadow:0 2px 0 rgba(0,65,101,.06),0 18px 40px -24px rgba(0,48,75,.35)}
+.dark .card{background:rgba(255,255,255,.06);border:1px solid rgba(232,239,243,.14);box-shadow:none}
+.lights{display:flex;gap:18px}.lights i{width:calc(var(--u)*2.2);height:calc(var(--u)*2.2);border-radius:50%;display:block;opacity:.25}
+.lights .g{background:#2fb36a}.lights .y{background:var(--yellow)}.lights .r{background:#d9473d}.lights .on{opacity:1;box-shadow:0 0 30px currentColor}
+.photo{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,38,58,.55) 0%,rgba(6,38,58,0) 26%,rgba(6,38,58,0) 42%,rgba(6,38,58,.92) 78%,#06263a 100%)}
+.bubble{width:calc(var(--u)*7)}
+ul.ticks{list-style:none;display:flex;flex-direction:column;gap:calc(var(--u)*1.1)}
+ul.ticks li{display:flex;gap:18px;font:600 calc(var(--u)*1.85)/1.3 S}
+ul.ticks li:before{content:"";flex:0 0 calc(var(--u)*1.5);height:calc(var(--u)*1.5);margin-top:6px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/70% no-repeat}
+.dark ul.ticks li{color:#fff}
+.legal{font:400 calc(var(--u)*.8)/1.3 S;color:var(--gray)}
+.photo-brand{position:absolute;left:var(--pad);top:calc(var(--pad) - 40px);padding:14px 22px 14px 14px;border-radius:999px;background:rgba(6,38,58,.88)}
+.photo-brand .brand{font-size:calc(var(--u)*1.25);gap:14px}.photo-brand .brand img{width:calc(var(--u)*3.2)}.photo-brand .brand small{font-size:calc(var(--u)*.8)}
+.photo-foot{align-items:center}.photo-foot .brand{font-size:calc(var(--u)*1.2);gap:14px}.photo-foot .brand img{width:calc(var(--u)*3)}.photo-foot .brand small{font-size:calc(var(--u)*.78)}

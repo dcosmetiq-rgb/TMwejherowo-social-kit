@@ -1,0 +1,26 @@
+{
+  "club": "Toastmasters Przykładowo",
+  "website": "przyklad-klub.pl",
+  "language": "pl",
+  "typography": "pl",
+  "meetingLine": "<b>Czwartek, 19:00</b> · ul. Przykładowa 1, Przykładowo<br>Toastmasters to organizacja non profit. Goście są u nas za darmo.",
+  "meetingShort": "<b>Czwartek, 19:00</b><br>ul. Przykładowa 1, Przykładowo<br>Non profit, goście za darmo",
+  "logo": "brand/toastmasters-logo.png",
+  "music": "warm-note",
+  "colors": {},
+  "labels": {
+    "tagline": "Klub mówców · Toastmasters International",
+    "swipe": "Przesuń",
+    "tryIt": "Spróbuj",
+    "weeklyQuestion": "Gorące pytanie tygodnia",
+    "weeklyQuestionSub": "Masz 1 do 2 minut. Bez przygotowania. Odpowiedz w komentarzu albo przyjdź i spróbuj na żywo.",
+    "ctaButton": "Zapisz spotkanie w kalendarzu",
+    "introKicker": "Czwartek, 19:00",
+    "outroKicker": "Dołącz jako gość",
+    "outroTitle": "Przyjdź w czwartek.<br><em>Możesz tylko patrzeć.</em>",
+    "questionKicker": "Gorące pytanie",
+    "questionSub": "Masz 2 minuty. Bez przygotowania.",
+    "questionEnd": "Twoja odpowiedź? Napisz w komentarzu.",
+    "overflowWarning": "UWAGA: slajd {n} ({type}) ma za dużo tekstu"
+  }
+}
