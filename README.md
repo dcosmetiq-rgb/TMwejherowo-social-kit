@@ -28,7 +28,7 @@ Full version: [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
 ## Quick start with Claude Code
 
 ```bash
-git clone <this repo> my-club-social && cd my-club-social
+git clone https://github.com/dcosmetiq-rgb/TMwejherowo-social-kit.git my-club-social && cd my-club-social
 cp club.config.example.json club.config.json      # or club.config.example.pl.json
 cd render && npm i && cd ..
 python3 -m pip install numpy scipy pillow
